@@ -1,0 +1,12 @@
+.Board{
+    display:grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    align-items: center;
+}
+
+.Box{
+    background-color: antiquewhite;
+    height: 95px;
+    width: 95px;
+}
