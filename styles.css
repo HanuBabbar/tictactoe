@@ -3,6 +3,8 @@
     grid-template-columns: repeat(3, 100px);
     grid-template-rows: repeat(3, 100px);
     align-items: center;
+    background-color: black;
+    width: 300px;
 }
 
 .Box{
